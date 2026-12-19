@@ -1,0 +1,509 @@
+{
+ "href": 448,
+ "frames": {
+  "kid_a1": {
+   "w": 173,
+   "h": 448,
+   "ax": 83,
+   "ay": 443,
+   "hand": null
+  },
+  "kid_a2": {
+   "w": 162,
+   "h": 375,
+   "ax": 90,
+   "ay": 370,
+   "hand": null
+  },
+  "kid_a3": {
+   "w": 163,
+   "h": 412,
+   "ax": 81,
+   "ay": 407,
+   "hand": null
+  },
+  "kid_a4": {
+   "w": 198,
+   "h": 423,
+   "ax": 102,
+   "ay": 418,
+   "hand": null
+  },
+  "kid_a5": {
+   "w": 153,
+   "h": 452,
+   "ax": 80,
+   "ay": 447,
+   "hand": null
+  },
+  "kid_a6": {
+   "w": 163,
+   "h": 437,
+   "ax": 80,
+   "ay": 432,
+   "hand": null
+  },
+  "kid_a7": {
+   "w": 146,
+   "h": 438,
+   "ax": 79,
+   "ay": 433,
+   "hand": null
+  },
+  "kid_a8": {
+   "w": 138,
+   "h": 330,
+   "ax": 72,
+   "ay": 325,
+   "hand": null
+  },
+  "kid_b1": {
+   "w": 143,
+   "h": 425,
+   "ax": 73,
+   "ay": 420,
+   "hand": null
+  },
+  "kid_b2": {
+   "w": 138,
+   "h": 407,
+   "ax": 63,
+   "ay": 402,
+   "hand": null
+  },
+  "kid_b3": {
+   "w": 164,
+   "h": 448,
+   "ax": 78,
+   "ay": 443,
+   "hand": null
+  },
+  "kid_b4": {
+   "w": 131,
+   "h": 345,
+   "ax": 73,
+   "ay": 340,
+   "hand": null
+  },
+  "kid_b5": {
+   "w": 184,
+   "h": 444,
+   "ax": 99,
+   "ay": 439,
+   "hand": null
+  },
+  "kid_b6": {
+   "w": 149,
+   "h": 452,
+   "ax": 68,
+   "ay": 447,
+   "hand": null
+  },
+  "kid_b7": {
+   "w": 159,
+   "h": 385,
+   "ax": 74,
+   "ay": 380,
+   "hand": null
+  },
+  "kid_b8": {
+   "w": 196,
+   "h": 442,
+   "ax": 106,
+   "ay": 437,
+   "hand": null
+  },
+  "staff_peon": {
+   "w": 248,
+   "h": 478,
+   "ax": 98,
+   "ay": 472,
+   "hand": null
+  },
+  "staff_reception": {
+   "w": 135,
+   "h": 473,
+   "ax": 64,
+   "ay": 467,
+   "hand": null
+  },
+  "staff_guard": {
+   "w": 257,
+   "h": 494,
+   "ax": 137,
+   "ay": 489,
+   "hand": null
+  },
+  "staff_vendor": {
+   "w": 255,
+   "h": 485,
+   "ax": 90,
+   "ay": 480,
+   "hand": null
+  },
+  "staff_librarian": {
+   "w": 169,
+   "h": 479,
+   "ax": 80,
+   "ay": 474,
+   "hand": null
+  },
+  "staff_lab": {
+   "w": 229,
+   "h": 483,
+   "ax": 95,
+   "ay": 478,
+   "hand": null
+  },
+  "staff_sweeper": {
+   "w": 255,
+   "h": 473,
+   "ax": 140,
+   "ay": 468,
+   "hand": null
+  },
+  "staff_shopkeeper": {
+   "w": 324,
+   "h": 480,
+   "ax": 138,
+   "ay": 475,
+   "hand": null
+  },
+  "parent_a1": {
+   "w": 296,
+   "h": 478,
+   "ax": 119,
+   "ay": 473,
+   "hand": null
+  },
+  "parent_a2": {
+   "w": 158,
+   "h": 460,
+   "ax": 76,
+   "ay": 455,
+   "hand": null
+  },
+  "parent_a3": {
+   "w": 264,
+   "h": 469,
+   "ax": 130,
+   "ay": 464,
+   "hand": null
+  },
+  "parent_a4": {
+   "w": 190,
+   "h": 456,
+   "ax": 97,
+   "ay": 451,
+   "hand": null
+  },
+  "parent_a5": {
+   "w": 244,
+   "h": 449,
+   "ax": 111,
+   "ay": 444,
+   "hand": null
+  },
+  "parent_a6": {
+   "w": 251,
+   "h": 470,
+   "ax": 123,
+   "ay": 465,
+   "hand": null
+  },
+  "parent_a7": {
+   "w": 221,
+   "h": 461,
+   "ax": 116,
+   "ay": 456,
+   "hand": null
+  },
+  "parent_a8": {
+   "w": 352,
+   "h": 459,
+   "ax": 178,
+   "ay": 453,
+   "hand": null
+  },
+  "parent_b1": {
+   "w": 184,
+   "h": 478,
+   "ax": 87,
+   "ay": 473,
+   "hand": null
+  },
+  "parent_b2": {
+   "w": 224,
+   "h": 467,
+   "ax": 74,
+   "ay": 462,
+   "hand": null
+  },
+  "parent_b3": {
+   "w": 198,
+   "h": 476,
+   "ax": 83,
+   "ay": 471,
+   "hand": null
+  },
+  "parent_b4": {
+   "w": 209,
+   "h": 460,
+   "ax": 109,
+   "ay": 455,
+   "hand": null
+  },
+  "parent_b5": {
+   "w": 253,
+   "h": 469,
+   "ax": 142,
+   "ay": 464,
+   "hand": null
+  },
+  "parent_b6": {
+   "w": 207,
+   "h": 465,
+   "ax": 107,
+   "ay": 460,
+   "hand": null
+  },
+  "parent_b7": {
+   "w": 251,
+   "h": 474,
+   "ax": 117,
+   "ay": 469,
+   "hand": null
+  },
+  "parent_b8": {
+   "w": 255,
+   "h": 456,
+   "ax": 119,
+   "ay": 451,
+   "hand": null
+  },
+  "parent_m_idle": {
+   "w": 199,
+   "h": 478,
+   "ax": 94,
+   "ay": 473,
+   "hand": null
+  },
+  "parent_m_walk1": {
+   "w": 291,
+   "h": 458,
+   "ax": 149,
+   "ay": 452,
+   "hand": null
+  },
+  "parent_m_walk2": {
+   "w": 270,
+   "h": 468,
+   "ax": 154,
+   "ay": 462,
+   "hand": null
+  },
+  "parent_m_point": {
+   "w": 421,
+   "h": 457,
+   "ax": 146,
+   "ay": 451,
+   "hand": null
+  },
+  "parent_f_idle": {
+   "w": 179,
+   "h": 443,
+   "ax": 95,
+   "ay": 438,
+   "hand": null
+  },
+  "parent_f_walk1": {
+   "w": 219,
+   "h": 428,
+   "ax": 106,
+   "ay": 422,
+   "hand": null
+  },
+  "parent_f_walk2": {
+   "w": 233,
+   "h": 404,
+   "ax": 116,
+   "ay": 399,
+   "hand": null
+  },
+  "parent_f_point": {
+   "w": 310,
+   "h": 439,
+   "ax": 100,
+   "ay": 433,
+   "hand": null
+  },
+  "kid_a1_walk1": {
+   "w": 229,
+   "h": 461,
+   "ax": 124,
+   "ay": 456,
+   "hand": null
+  },
+  "kid_a1_walk2": {
+   "w": 201,
+   "h": 461,
+   "ax": 106,
+   "ay": 456,
+   "hand": null
+  },
+  "kid_a1_talk": {
+   "w": 205,
+   "h": 456,
+   "ax": 88,
+   "ay": 451,
+   "hand": null
+  },
+  "kid_b3_walk1": {
+   "w": 242,
+   "h": 451,
+   "ax": 128,
+   "ay": 446,
+   "hand": null
+  },
+  "kid_b3_walk2": {
+   "w": 148,
+   "h": 456,
+   "ax": 75,
+   "ay": 451,
+   "hand": null
+  },
+  "kid_b3_talk": {
+   "w": 193,
+   "h": 455,
+   "ax": 73,
+   "ay": 450,
+   "hand": null
+  },
+  "kid_a5_walk1": {
+   "w": 228,
+   "h": 456,
+   "ax": 117,
+   "ay": 451,
+   "hand": null
+  },
+  "kid_a5_walk2": {
+   "w": 189,
+   "h": 462,
+   "ax": 93,
+   "ay": 457,
+   "hand": null
+  },
+  "kid_a5_talk": {
+   "w": 196,
+   "h": 463,
+   "ax": 76,
+   "ay": 458,
+   "hand": null
+  },
+  "staff_peon_walk1": {
+   "w": 256,
+   "h": 492,
+   "ax": 139,
+   "ay": 487,
+   "hand": null
+  },
+  "staff_peon_walk2": {
+   "w": 181,
+   "h": 500,
+   "ax": 76,
+   "ay": 495,
+   "hand": null
+  },
+  "staff_peon_talk": {
+   "w": 236,
+   "h": 486,
+   "ax": 96,
+   "ay": 481,
+   "hand": null
+  },
+  "staff_lab_walk1": {
+   "w": 237,
+   "h": 486,
+   "ax": 124,
+   "ay": 481,
+   "hand": null
+  },
+  "staff_lab_walk2": {
+   "w": 215,
+   "h": 490,
+   "ax": 121,
+   "ay": 485,
+   "hand": null
+  },
+  "staff_lab_talk": {
+   "w": 229,
+   "h": 491,
+   "ax": 97,
+   "ay": 486,
+   "hand": null
+  },
+  "staff_guard_walk1": {
+   "w": 256,
+   "h": 510,
+   "ax": 141,
+   "ay": 505,
+   "hand": null
+  },
+  "staff_guard_walk2": {
+   "w": 224,
+   "h": 515,
+   "ax": 111,
+   "ay": 510,
+   "hand": null
+  },
+  "staff_guard_talk": {
+   "w": 252,
+   "h": 502,
+   "ax": 123,
+   "ay": 497,
+   "hand": null
+  },
+  "papa_kabir": {
+   "w": 191,
+   "h": 456,
+   "ax": 93,
+   "ay": 451,
+   "hand": null
+  },
+  "papa_kabir_walk1": {
+   "w": 219,
+   "h": 455,
+   "ax": 121,
+   "ay": 450,
+   "hand": null
+  },
+  "papa_kabir_walk2": {
+   "w": 214,
+   "h": 454,
+   "ax": 119,
+   "ay": 449,
+   "hand": null
+  },
+  "papa_kabir_offer": {
+   "w": 296,
+   "h": 454,
+   "ax": 91,
+   "ay": 449,
+   "hand": null
+  },
+  "papa_bunty": {
+   "w": 196,
+   "h": 456,
+   "ax": 92,
+   "ay": 451,
+   "hand": null
+  },
+  "papa_bunty_wave": {
+   "w": 228,
+   "h": 456,
+   "ax": 95,
+   "ay": 451,
+   "hand": null
+  }
+ }
+}

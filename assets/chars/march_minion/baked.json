@@ -1,0 +1,25 @@
+{
+"v": 1,
+"files": {
+"frames/air_heavy.png": 1797325522,
+"frames/air_light.png": 1797325522,
+"frames/block.png": 1797325522,
+"frames/crouch.png": 1797325522,
+"frames/dizzy.png": 1797325522,
+"frames/guard2.png": 1797325522,
+"frames/heavy.png": 1797325522,
+"frames/hit_high.png": 1797325522,
+"frames/idle.png": 1797325522,
+"frames/jab.png": 1797325522,
+"frames/jump.png": 1797325522,
+"frames/knockdown.png": 1797325522,
+"frames/launched.png": 1797325522,
+"frames/launched2.png": 1797325522,
+"frames/low.png": 1797325522,
+"frames/sp1.png": 1797325522,
+"frames/taunt.png": 1797325522,
+"frames/walk1.png": 1797325522,
+"frames/walk2.png": 1797325522,
+"busts/neutral.png": 1797290946
+}
+}

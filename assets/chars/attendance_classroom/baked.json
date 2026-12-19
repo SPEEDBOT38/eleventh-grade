@@ -1,0 +1,17 @@
+{
+"v": 1,
+"files": {
+"frames/attack.png": 1797325515,
+"frames/hurt.png": 1797325515,
+"frames/idle.png": 1797325515,
+"frames/idle2.png": 1797586968,
+"frames/idle3.png": 1797586968,
+"frames/move1.png": 1797586968,
+"frames/move2.png": 1797586968,
+"frames/roar.png": 1797586968,
+"frames/shout.png": 1797325515,
+"frames/strike2.png": 1797586968,
+"frames/wind2.png": 1797586968,
+"busts/neutral.png": 1797303920
+}
+}

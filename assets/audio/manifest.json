@@ -1,0 +1,285 @@
+{
+ "sfx": {
+  "hit1": [
+   "sfx/hit1_1.wav",
+   "sfx/hit1_2.wav",
+   "sfx/hit1_3.wav",
+   "sfx/hit1_4.wav"
+  ],
+  "hit2": [
+   "sfx/hit2_1.wav",
+   "sfx/hit2_2.wav",
+   "sfx/hit2_3.wav",
+   "sfx/hit2_4.wav"
+  ],
+  "hit3": [
+   "sfx/hit3_1.wav",
+   "sfx/hit3_2.wav",
+   "sfx/hit3_3.wav",
+   "sfx/hit3_4.wav"
+  ],
+  "block": [
+   "sfx/block_1.wav",
+   "sfx/block_2.wav",
+   "sfx/block_3.wav"
+  ],
+  "whoosh": [
+   "sfx/whoosh_1.wav",
+   "sfx/whoosh_2.wav",
+   "sfx/whoosh_3.wav",
+   "sfx/whoosh_4.wav"
+  ],
+  "whoosh_heavy": [
+   "sfx/whoosh_heavy_1.wav",
+   "sfx/whoosh_heavy_2.wav",
+   "sfx/whoosh_heavy_3.wav",
+   "sfx/whoosh_heavy_4.wav"
+  ],
+  "dash": [
+   "sfx/dash_1.wav",
+   "sfx/dash_2.wav",
+   "sfx/dash_3.wav"
+  ],
+  "throw": [
+   "sfx/throw_1.wav",
+   "sfx/throw_2.wav"
+  ],
+  "knockdown": [
+   "sfx/knockdown_1.wav",
+   "sfx/knockdown_2.wav"
+  ],
+  "wallsplat": [
+   "sfx/wallsplat_1.wav"
+  ],
+  "clash": [
+   "sfx/clash_1.wav",
+   "sfx/clash_2.wav"
+  ],
+  "counter": [
+   "sfx/counter_1.wav"
+  ],
+  "super": [
+   "sfx/super_1.wav"
+  ],
+  "impact_boom": [
+   "sfx/impact_boom_1.wav"
+  ],
+  "ko": [
+   "sfx/ko_1.wav"
+  ],
+  "stamp": [
+   "sfx/stamp_1.wav",
+   "sfx/stamp_2.wav"
+  ],
+  "bell": [
+   "sfx/bell_1.wav"
+  ],
+  "bell_loop": [
+   "sfx/bell_loop_1.wav"
+  ],
+  "whistle": [
+   "sfx/whistle_1.wav"
+  ],
+  "chalk": [
+   "sfx/chalk_1.wav",
+   "sfx/chalk_2.wav",
+   "sfx/chalk_3.wav"
+  ],
+  "paper": [
+   "sfx/paper_1.wav",
+   "sfx/paper_2.wav",
+   "sfx/paper_3.wav"
+  ],
+  "pen_click": [
+   "sfx/pen_click_1.wav",
+   "sfx/pen_click_2.wav"
+  ],
+  "pen_flick": [
+   "sfx/pen_flick_1.wav",
+   "sfx/pen_flick_2.wav"
+  ],
+  "pen_clack": [
+   "sfx/pen_clack_1.wav",
+   "sfx/pen_clack_2.wav"
+  ],
+  "blast": [
+   "sfx/blast_1.wav"
+  ],
+  "fire": [
+   "sfx/fire_1.wav"
+  ],
+  "zap": [
+   "sfx/zap_1.wav",
+   "sfx/zap_2.wav"
+  ],
+  "drone": [
+   "sfx/drone_1.wav"
+  ],
+  "crunch": [
+   "sfx/crunch_1.wav",
+   "sfx/crunch_2.wav",
+   "sfx/crunch_3.wav"
+  ],
+  "coin": [
+   "sfx/coin_1.wav",
+   "sfx/coin_2.wav",
+   "sfx/coin_3.wav",
+   "sfx/coin_4.wav"
+  ],
+  "pickup": [
+   "sfx/pickup_1.wav",
+   "sfx/pickup_2.wav",
+   "sfx/pickup_3.wav"
+  ],
+  "locker": [
+   "sfx/locker_1.wav",
+   "sfx/locker_2.wav"
+  ],
+  "door": [
+   "sfx/door_1.wav",
+   "sfx/door_2.wav"
+  ],
+  "step": [
+   "sfx/step_1.wav",
+   "sfx/step_2.wav",
+   "sfx/step_3.wav",
+   "sfx/step_4.wav"
+  ],
+  "step_heavy": [
+   "sfx/step_heavy_1.wav",
+   "sfx/step_heavy_2.wav"
+  ],
+  "cheer": [
+   "sfx/cheer_1.wav"
+  ],
+  "boo": [
+   "sfx/boo_1.wav"
+  ],
+  "gasp": [
+   "sfx/gasp_1.wav"
+  ],
+  "select": [
+   "sfx/select_1.wav"
+  ],
+  "confirm": [
+   "sfx/confirm_1.wav"
+  ],
+  "cancel": [
+   "sfx/cancel_1.wav"
+  ],
+  "tag": [
+   "sfx/tag_1.wav"
+  ],
+  "talk": [
+   "sfx/talk_1.wav",
+   "sfx/talk_2.wav",
+   "sfx/talk_3.wav"
+  ],
+  "levelup": [
+   "sfx/levelup_1.wav"
+  ],
+  "quest": [
+   "sfx/quest_1.wav"
+  ],
+  "land": [
+   "sfx/land_1.wav",
+   "sfx/land_2.wav",
+   "sfx/land_3.wav"
+  ],
+  "jump": [
+   "sfx/jump_1.wav",
+   "sfx/jump_2.wav"
+  ]
+ },
+ "music": {
+  "ashwatthama": "music/ashwatthama.ogg",
+  "battle": "music/battle.ogg",
+  "battle2": "music/battle2.ogg",
+  "boss": "music/boss.ogg",
+  "canteen": "music/canteen.ogg",
+  "credits": "music/credits.ogg",
+  "defeat": "music/defeat.ogg",
+  "fear": "music/fear.ogg",
+  "lowhp": "music/lowhp.ogg",
+  "menu": "music/menu.ogg",
+  "sad": "music/sad.ogg",
+  "school": "music/school.ogg",
+  "victory": "music/victory.ogg"
+ },
+ "voice": {
+  "ann_absent": "voice_tts/ann_absent.wav",
+  "ann_backbencher": "voice_tts/ann_backbencher.wav",
+  "ann_chalk": "voice_tts/ann_chalk.wav",
+  "ann_counter": "voice_tts/ann_counter.wav",
+  "ann_detention": "voice_tts/ann_detention.wav",
+  "ann_dhishoom": "voice_tts/ann_dhishoom.wav",
+  "ann_fight": "voice_tts/ann_fight.wav",
+  "ann_firststrike": "voice_tts/ann_firststrike.wav",
+  "ann_fullmarks": "voice_tts/ann_fullmarks.wav",
+  "ann_ko": "voice_tts/ann_ko.wav",
+  "ann_passed": "voice_tts/ann_passed.wav",
+  "ann_perfect": "voice_tts/ann_perfect.wav",
+  "ann_period1": "voice_tts/ann_period1.wav",
+  "ann_tag": "voice_tts/ann_tag.wav",
+  "ann_time": "voice_tts/ann_time.wav",
+  "ann_wall": "voice_tts/ann_wall.wav",
+  "ash_1": "voice_tts/ash_1.wav",
+  "ash_2": "voice_tts/ash_2.wav",
+  "ash_3": "voice_tts/ash_3.wav",
+  "ash_4": "voice_tts/ash_4.wav",
+  "ash_5": "voice_tts/ash_5.wav",
+  "duster_1": "voice_tts/duster_1.wav",
+  "duster_2": "voice_tts/duster_2.wav",
+  "duster_3": "voice_tts/duster_3.wav",
+  "duster_4": "voice_tts/duster_4.wav",
+  "duster_5": "voice_tts/duster_5.wav",
+  "hero_1": "voice_tts/hero_1.wav",
+  "hero_2": "voice_tts/hero_2.wav",
+  "hero_3": "voice_tts/hero_3.wav",
+  "hero_4": "voice_tts/hero_4.wav",
+  "hero_5": "voice_tts/hero_5.wav",
+  "mumma_dinner": "voice_tts/mumma_dinner.wav",
+  "mumma_marks": "voice_tts/mumma_marks.wav",
+  "name_ashwatthama": "voice_tts/name_ashwatthama.wav",
+  "name_circuit": "voice_tts/name_circuit.wav",
+  "name_duster": "voice_tts/name_duster.wav",
+  "name_hero": "voice_tts/name_hero.wav",
+  "name_pen": "voice_tts/name_pen.wav",
+  "name_rage": "voice_tts/name_rage.wav",
+  "name_sports": "voice_tts/name_sports.wav",
+  "name_tech": "voice_tts/name_tech.wav",
+  "name_tycoon": "voice_tts/name_tycoon.wav",
+  "pa_1": "voice_tts/pa_1.wav",
+  "pa_2": "voice_tts/pa_2.wav",
+  "pa_3": "voice_tts/pa_3.wav",
+  "pen_1": "voice_tts/pen_1.wav",
+  "pen_2": "voice_tts/pen_2.wav",
+  "pen_3": "voice_tts/pen_3.wav",
+  "pen_4": "voice_tts/pen_4.wav",
+  "pen_5": "voice_tts/pen_5.wav",
+  "rage_1": "voice_tts/rage_1.wav",
+  "rage_2": "voice_tts/rage_2.wav",
+  "rage_3": "voice_tts/rage_3.wav",
+  "rage_4": "voice_tts/rage_4.wav",
+  "rage_5": "voice_tts/rage_5.wav",
+  "sports_1": "voice_tts/sports_1.wav",
+  "sports_2": "voice_tts/sports_2.wav",
+  "sports_3": "voice_tts/sports_3.wav",
+  "sports_4": "voice_tts/sports_4.wav",
+  "sports_5": "voice_tts/sports_5.wav",
+  "tech_1": "voice_tts/tech_1.wav",
+  "tech_2": "voice_tts/tech_2.wav",
+  "tech_3": "voice_tts/tech_3.wav",
+  "tech_4": "voice_tts/tech_4.wav",
+  "tech_5": "voice_tts/tech_5.wav",
+  "tycoon_1": "voice_tts/tycoon_1.wav",
+  "tycoon_2": "voice_tts/tycoon_2.wav",
+  "tycoon_3": "voice_tts/tycoon_3.wav",
+  "tycoon_4": "voice_tts/tycoon_4.wav",
+  "tycoon_5": "voice_tts/tycoon_5.wav",
+  "whisper_1": "voice_tts/whisper_1.wav",
+  "whisper_2": "voice_tts/whisper_2.wav",
+  "whisper_3": "voice_tts/whisper_3.wav",
+  "whisper_4": "voice_tts/whisper_4.wav"
+ }
+}

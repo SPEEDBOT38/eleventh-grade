@@ -1,0 +1,187 @@
+{
+ "href": 780,
+ "frames": {
+  "idle": {
+   "w": 748,
+   "h": 788,
+   "ax": 332,
+   "ay": 782,
+   "hand": null
+  },
+  "walk1": {
+   "w": 728,
+   "h": 777,
+   "ax": 354,
+   "ay": 772,
+   "hand": null
+  },
+  "walk2": {
+   "w": 710,
+   "h": 778,
+   "ax": 401,
+   "ay": 773,
+   "hand": null
+  },
+  "block": {
+   "w": 631,
+   "h": 825,
+   "ax": 366,
+   "ay": 819,
+   "hand": null
+  },
+  "hit_high": {
+   "w": 584,
+   "h": 735,
+   "ax": 335,
+   "ay": 730,
+   "hand": null
+  },
+  "kneel": {
+   "w": 680,
+   "h": 632,
+   "ax": 339,
+   "ay": 626,
+   "hand": null
+  },
+  "bow_wind": {
+   "w": 720,
+   "h": 802,
+   "ax": 346,
+   "ay": 797,
+   "hand": null
+  },
+  "bow_fire": {
+   "w": 654,
+   "h": 805,
+   "ax": 344,
+   "ay": 800,
+   "hand": null
+  },
+  "bash": {
+   "w": 828,
+   "h": 726,
+   "ax": 413,
+   "ay": 720,
+   "hand": null
+  },
+  "stomp": {
+   "w": 582,
+   "h": 736,
+   "ax": 314,
+   "ay": 731,
+   "hand": null
+  },
+  "roar": {
+   "w": 569,
+   "h": 708,
+   "ax": 335,
+   "ay": 703,
+   "hand": null
+  },
+  "rain_wind": {
+   "w": 652,
+   "h": 814,
+   "ax": 343,
+   "ay": 809,
+   "hand": null
+  },
+  "rain": {
+   "w": 664,
+   "h": 802,
+   "ax": 366,
+   "ay": 797,
+   "hand": null
+  },
+  "brahma": {
+   "w": 821,
+   "h": 737,
+   "ax": 410,
+   "ay": 731,
+   "hand": null
+  },
+  "brahma_wind": {
+   "w": 631,
+   "h": 826,
+   "ax": 366,
+   "ay": 821,
+   "hand": null
+  },
+  "counter": {
+   "w": 681,
+   "h": 634,
+   "ax": 340,
+   "ay": 628,
+   "hand": null
+  },
+  "backstep": {
+   "w": 537,
+   "h": 793,
+   "ax": 252,
+   "ay": 788,
+   "hand": null
+  },
+  "taunt": {
+   "w": 534,
+   "h": 796,
+   "ax": 292,
+   "ay": 790,
+   "hand": null
+  },
+  "intro": {
+   "w": 569,
+   "h": 796,
+   "ax": 325,
+   "ay": 790,
+   "hand": null
+  },
+  "walk3": {
+   "w": 715,
+   "h": 758,
+   "ax": 329,
+   "ay": 752,
+   "hand": null
+  },
+  "walk4": {
+   "w": 703,
+   "h": 758,
+   "ax": 329,
+   "ay": 752,
+   "hand": null
+  },
+  "idle2": {
+   "w": 753,
+   "h": 793,
+   "ax": 342,
+   "ay": 788,
+   "hand": null
+  },
+  "idle3": {
+   "w": 732,
+   "h": 789,
+   "ax": 318,
+   "ay": 784,
+   "hand": null
+  },
+  "punch_wind": {
+   "w": 770,
+   "h": 788,
+   "ax": 354,
+   "ay": 782,
+   "hand": null
+  },
+  "punch": {
+   "w": 749,
+   "h": 781,
+   "ax": 279,
+   "ay": 776,
+   "hand": null
+  },
+  "leap": {
+   "w": 630,
+   "h": 862,
+   "ax": 154,
+   "ay": 857,
+   "hand": null
+  }
+ }
+}

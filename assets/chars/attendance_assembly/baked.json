@@ -1,0 +1,20 @@
+{
+"v": 1,
+"files": {
+"frames/hurt.png": 1797304186,
+"frames/idle.png": 1797304186,
+"frames/idle2.png": 1797586968,
+"frames/idle3.png": 1797586968,
+"frames/move1.png": 1797586968,
+"frames/move2.png": 1797586968,
+"frames/roar.png": 1797586968,
+"frames/slam.png": 1797304186,
+"frames/strike2.png": 1797586968,
+"frames/whistle.png": 1797304186,
+"frames/wind2.png": 1797586968,
+"busts/neutral.png": 1797304186,
+"frames/leap.png": 1797589647,
+"frames/punch.png": 1797589647,
+"frames/punch_wind.png": 1797589647
+}
+}

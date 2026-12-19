@@ -1,0 +1,236 @@
+{
+ "assembly_a.png": {
+  "wall_floor": 0.81,
+  "stand": 0.88,
+  "clear_left": 0.155,
+  "clear_right": 0.845
+ },
+ "assembly_b.png": {
+  "wall_floor": 0.8,
+  "stand": 0.87,
+  "clear_left": 0.06,
+  "clear_right": 0.743
+ },
+ "banyan_a.png": {
+  "wall_floor": 0.83,
+  "stand": 0.9,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "banyan_b.png": {
+  "wall_floor": 0.84,
+  "stand": 0.91,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "bike_shed_a.png": {
+  "wall_floor": 0.83,
+  "stand": 0.9,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "bike_shed_b.png": {
+  "wall_floor": 0.83,
+  "stand": 0.9,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "canteen_a.png": {
+  "wall_floor": 0.813,
+  "stand": 0.883,
+  "clear_left": 0.224,
+  "clear_right": 0.869
+ },
+ "canteen_b.png": {
+  "wall_floor": 0.827,
+  "stand": 0.897,
+  "clear_left": 0.069,
+  "clear_right": 0.864
+ },
+ "chem_lab_a.png": {
+  "wall_floor": 0.824,
+  "stand": 0.894,
+  "clear_left": 0.129,
+  "clear_right": 0.938
+ },
+ "chem_lab_b.png": {
+  "wall_floor": 0.871,
+  "stand": 0.941,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "classroom_a.png": {
+  "wall_floor": 0.84,
+  "stand": 0.91,
+  "clear_left": 0.395,
+  "clear_right": 0.929
+ },
+ "classroom_b.png": {
+  "wall_floor": 0.84,
+  "stand": 0.91,
+  "clear_left": 0.126,
+  "clear_right": 0.933
+ },
+ "cooler_a.png": {
+  "wall_floor": 0.82,
+  "stand": 0.89,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "corridor_11_a.png": {
+  "wall_floor": 0.793,
+  "stand": 0.863,
+  "clear_left": 0.06,
+  "clear_right": 0.931
+ },
+ "corridor_11_b.png": {
+  "wall_floor": 0.807,
+  "stand": 0.877,
+  "clear_left": 0.06,
+  "clear_right": 0.369
+ },
+ "corridor_a.png": {
+  "wall_floor": 0.799,
+  "stand": 0.869,
+  "clear_left": 0.081,
+  "clear_right": 0.936
+ },
+ "corridor_b.png": {
+  "wall_floor": 0.799,
+  "stand": 0.869,
+  "clear_left": 0.067,
+  "clear_right": 0.85
+ },
+ "exam_hall_a.png": {
+  "wall_floor": 0.8,
+  "stand": 0.87,
+  "clear_left": 0.181,
+  "clear_right": 0.936
+ },
+ "exam_hall_b.png": {
+  "wall_floor": 0.82,
+  "stand": 0.89,
+  "clear_left": 0.257,
+  "clear_right": 0.938
+ },
+ "gate_a.png": {
+  "wall_floor": 0.86,
+  "stand": 0.93,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "gate_b.png": {
+  "wall_floor": 0.86,
+  "stand": 0.93,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "kitchen_a.png": {
+  "wall_floor": 0.8,
+  "stand": 0.87,
+  "clear_left": 0.379,
+  "clear_right": 0.886
+ },
+ "library_a.png": {
+  "wall_floor": 0.84,
+  "stand": 0.91,
+  "clear_left": 0.164,
+  "clear_right": 0.876
+ },
+ "library_b.png": {
+  "wall_floor": 0.84,
+  "stand": 0.91,
+  "clear_left": 0.067,
+  "clear_right": 0.519
+ },
+ "physics_lab_a.png": {
+  "wall_floor": 0.8,
+  "stand": 0.87,
+  "clear_left": 0.15,
+  "clear_right": 0.729
+ },
+ "physics_lab_b.png": {
+  "wall_floor": 0.82,
+  "stand": 0.89,
+  "clear_left": 0.06,
+  "clear_right": 0.893
+ },
+ "principal_office_a.png": {
+  "wall_floor": 0.84,
+  "stand": 0.91,
+  "clear_left": 0.167,
+  "clear_right": 0.936
+ },
+ "principal_office_b.png": {
+  "wall_floor": 0.863,
+  "stand": 0.933,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "roots_a.png": {
+  "wall_floor": 0.84,
+  "stand": 0.91,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "sports_room_a.png": {
+  "wall_floor": 0.804,
+  "stand": 0.874,
+  "clear_left": 0.188,
+  "clear_right": 0.786
+ },
+ "sports_room_b.png": {
+  "wall_floor": 0.835,
+  "stand": 0.905,
+  "clear_left": 0.071,
+  "clear_right": 0.843
+ },
+ "staff_room_a.png": {
+  "wall_floor": 0.832,
+  "stand": 0.902,
+  "clear_left": 0.26,
+  "clear_right": 0.805
+ },
+ "staff_room_b.png": {
+  "wall_floor": 0.885,
+  "stand": 0.955,
+  "clear_left": 0.071,
+  "clear_right": 0.84
+ },
+ "stairwell_a.png": {
+  "wall_floor": 0.896,
+  "stand": 0.966,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "store_room_a.png": {
+  "wall_floor": 0.82,
+  "stand": 0.89,
+  "clear_left": 0.188,
+  "clear_right": 0.919
+ },
+ "store_room_b.png": {
+  "wall_floor": 0.82,
+  "stand": 0.89,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ },
+ "terrace_a.png": {
+  "wall_floor": 0.82,
+  "stand": 0.89,
+  "clear_left": 0.06,
+  "clear_right": 0.924
+ },
+ "terrace_b.png": {
+  "wall_floor": 0.82,
+  "stand": 0.89,
+  "clear_left": 0.105,
+  "clear_right": 0.843
+ },
+ "vent_a.png": {
+  "wall_floor": 0.86,
+  "stand": 0.93,
+  "clear_left": 0.06,
+  "clear_right": 0.938
+ }
+}

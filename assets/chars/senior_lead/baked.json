@@ -1,0 +1,31 @@
+{
+"v": 1,
+"files": {
+"frames/air_heavy.png": 1797289193,
+"frames/block.png": 1797289193,
+"frames/crouch.png": 1797289193,
+"frames/heavy.png": 1797289193,
+"frames/heavy_wind.png": 1797289193,
+"frames/hit_high.png": 1797289193,
+"frames/idle.png": 1797289193,
+"frames/jab.png": 1797289193,
+"frames/jump.png": 1797289193,
+"frames/knockdown.png": 1797289193,
+"frames/launched.png": 1797289193,
+"frames/launcher.png": 1797289193,
+"frames/low.png": 1797289193,
+"frames/sp1.png": 1797289193,
+"frames/sp1_wind.png": 1797289193,
+"frames/sp2.png": 1797289193,
+"frames/super.png": 1797289194,
+"frames/super_wind.png": 1797289193,
+"frames/taunt.png": 1797289194,
+"frames/walk1.png": 1797289194,
+"frames/walk2.png": 1797289194,
+"frames/win.png": 1797289194,
+"busts/hurt.png": 1797320794,
+"busts/neutral.png": 1797320794,
+"busts/shout.png": 1797320795,
+"busts/smug.png": 1797320794
+}
+}

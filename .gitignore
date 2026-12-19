@@ -1,0 +1,14 @@
+.godot/
+*.import
+shots/
+.env
+assets/_probe/
+refs/
+assets/chars/*/raw/
+assets/**/raw/
+tools/__pycache__/
+build/
+trailer/assets/footage/
+trailer/renders/
+trailer/node_modules/
+trailer/.hyperframes/

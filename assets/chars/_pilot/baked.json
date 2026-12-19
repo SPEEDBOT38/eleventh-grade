@@ -1,0 +1,18 @@
+{
+"v": 1,
+"files": {
+"frames/block.png": 1797325511,
+"frames/crouch.png": 1797325511,
+"frames/hit_high.png": 1797325511,
+"frames/idle.png": 1797325511,
+"frames/jab.png": 1797325511,
+"frames/jump.png": 1797325511,
+"frames/knockdown.png": 1797325511,
+"frames/launched.png": 1797325511,
+"frames/run.png": 1797325511,
+"frames/taunt.png": 1797325511,
+"frames/walk1.png": 1797325511,
+"frames/walk2.png": 1797325511,
+"frames/win.png": 1797325511
+}
+}

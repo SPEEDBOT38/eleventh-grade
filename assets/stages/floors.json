@@ -1,0 +1,104 @@
+{
+ "assembly.png": {
+  "wall_floor": 0.78,
+  "stand": 0.85,
+  "clear_left": 0.093,
+  "clear_right": 1.0
+ },
+ "assembly_final.png": {
+  "wall_floor": 0.8,
+  "stand": 0.87,
+  "clear_left": 0.14,
+  "clear_right": 0.867
+ },
+ "banyan.png": {
+  "wall_floor": 0.84,
+  "stand": 0.91,
+  "clear_left": 0.0,
+  "clear_right": 1.0
+ },
+ "bike_shed.png": {
+  "wall_floor": 0.82,
+  "stand": 0.89,
+  "clear_left": 0.0,
+  "clear_right": 1.0
+ },
+ "canteen.png": {
+  "wall_floor": 0.8,
+  "stand": 0.87,
+  "clear_left": 0.133,
+  "clear_right": 0.895
+ },
+ "chem_lab.png": {
+  "wall_floor": 0.8,
+  "stand": 0.87,
+  "clear_left": 0.0,
+  "clear_right": 0.993
+ },
+ "classroom.png": {
+  "wall_floor": 0.8,
+  "stand": 0.87,
+  "clear_left": 0.14,
+  "clear_right": 0.84
+ },
+ "corridor.png": {
+  "wall_floor": 0.8,
+  "stand": 0.87,
+  "clear_left": 0.0,
+  "clear_right": 1.0
+ },
+ "exam_hall.png": {
+  "wall_floor": 0.78,
+  "stand": 0.85,
+  "clear_left": 0.0,
+  "clear_right": 0.771
+ },
+ "gate.png": {
+  "wall_floor": 0.86,
+  "stand": 0.93,
+  "clear_left": 0.0,
+  "clear_right": 1.0
+ },
+ "library.png": {
+  "wall_floor": 0.81,
+  "stand": 0.88,
+  "clear_left": 0.081,
+  "clear_right": 0.92
+ },
+ "physics_lab.png": {
+  "wall_floor": 0.81,
+  "stand": 0.88,
+  "clear_left": 0.131,
+  "clear_right": 0.91
+ },
+ "principal_office.png": {
+  "wall_floor": 0.83,
+  "stand": 0.9,
+  "clear_left": 0.086,
+  "clear_right": 0.92
+ },
+ "sports_room.png": {
+  "wall_floor": 0.81,
+  "stand": 0.88,
+  "clear_left": 0.121,
+  "clear_right": 0.845
+ },
+ "staff_room.png": {
+  "wall_floor": 0.82,
+  "stand": 0.89,
+  "clear_left": 0.133,
+  "clear_right": 0.86
+ },
+ "store_room.png": {
+  "wall_floor": 0.82,
+  "stand": 0.89,
+  "clear_left": 0.0,
+  "clear_right": 1.0
+ },
+ "terrace.png": {
+  "wall_floor": 0.82,
+  "stand": 0.89,
+  "clear_left": 0.005,
+  "clear_right": 0.986
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "href": 440,
+ "frames": {
+  "idle": {
+   "w": 184,
+   "h": 448,
+   "ax": 93,
+   "ay": 443,
+   "hand": null
+  },
+  "hit_high": {
+   "w": 297,
+   "h": 445,
+   "ax": 156,
+   "ay": 440,
+   "hand": null
+  },
+  "hit_low": {
+   "w": 252,
+   "h": 398,
+   "ax": 88,
+   "ay": 393,
+   "hand": null
+  },
+  "block": {
+   "w": 230,
+   "h": 432,
+   "ax": 106,
+   "ay": 427,
+   "hand": null
+  },
+  "launched": {
+   "w": 380,
+   "h": 343,
+   "ax": 189,
+   "ay": 337,
+   "hand": null
+  },
+  "fall": {
+   "w": 344,
+   "h": 408,
+   "ax": 171,
+   "ay": 403,
+   "hand": null
+  },
+  "knockdown": {
+   "w": 426,
+   "h": 176,
+   "ax": 212,
+   "ay": 171,
+   "hand": null
+  },
+  "getup": {
+   "w": 281,
+   "h": 383,
+   "ax": 140,
+   "ay": 378,
+   "hand": null
+  },
+  "dizzy": {
+   "w": 260,
+   "h": 449,
+   "ax": 129,
+   "ay": 444,
+   "hand": null
+  }
+ }
+}
