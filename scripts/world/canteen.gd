@@ -38,7 +38,7 @@ func can_pause() -> bool:
 
 
 func _ready() -> void:
-	Game.event.emit("music", {"id": "menu"})
+	Game.event.emit("music", {"id": "canteen"})
 	if ResourceLoader.exists(CHEM):
 		var scr = load(CHEM)
 		if scr and scr.has_method("available"):

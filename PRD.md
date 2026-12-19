@@ -128,7 +128,7 @@ Set dressing: blackboards ("DO NOT FIGHT IN CORRIDOR" keeps being rewritten), re
 Ashwatthama photo hidden), PT banner, red "PARENTS ARE COMING" banner in fear zones.
 
 == 9 AUDIO
-Chiptune + tabla/dhol fusion; assembly-ground march for menu. Bell clang = round start; continuous bell = safe-zone timer, annoying ON
+1970s Bombay film score: school brass band, strings, tabla; assembly-ground march for menu. Bell clang = round start; continuous bell = safe-zone timer, annoying ON
 PURPOSE — muting it is a shop upgrade. Fear zone: distant parental-footstep drone. Tag-in callouts; personal themes at chemistry rank 3.
 
 == 10 ENGAGEMENT

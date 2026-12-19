@@ -49,7 +49,9 @@ const SONGS := {
 const BASE_DB := -10.0
 const STINGS := ["victory", "defeat"]    ## one-shots, no loop
 const ALIAS := {"title": "menu", "rival": "battle2", "classroom": "school", "corridor": "school", "credits_theme": "credits"}
-const FADE := 1.2
+const FADE := 0.5
+## track not on disk yet -> closest existing track
+const FALLBACK := {"school_tense": "school", "alone": "sad", "mystery": "fear", "banter": "menu", "tension": "boss", "warm": "canteen", "resolve": "credits", "myth": "ashwatthama", "ptm": "battle2"}
 
 var cache := {}          ## procedural fallback renders
 var streams := {}        ## file tracks
@@ -119,6 +121,8 @@ func play(id: String) -> void:
 				_lay.play()
 				create_tween().tween_property(_lay, "volume_db", _target_db() - 3.0, 0.6)
 		return
+	if not Sfx.music_files.has(id) and FALLBACK.has(id):
+		id = FALLBACK[id]
 	_drop_layer()
 	var s := _stream_for(id)
 	if s == null or (current == id and _a.playing):
@@ -142,11 +146,13 @@ func _swap(s: AudioStream) -> void:
 	_a = _b
 	_b = old
 	_a.stream = s
-	_a.volume_db = -80.0 if _b.playing else _target_db()
+	var sting: bool = STINGS.has(current)
+	_a.volume_db = -80.0 if (_b.playing and not sting) else _target_db()
 	_a.play()
 	if _b.playing:
 		_tw = create_tween().set_parallel(true)
-		_tw.tween_property(_a, "volume_db", _target_db(), FADE)
+		if not sting:
+			_tw.tween_property(_a, "volume_db", _target_db(), FADE)
 		_tw.tween_property(_b, "volume_db", -80.0, FADE)
 		_tw.chain().tween_callback(_b.stop)
 

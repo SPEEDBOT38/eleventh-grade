@@ -20,6 +20,7 @@ var tip_flash := 0.0
 
 
 func _init() -> void:
+	super()
 	custom_body = true
 	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 

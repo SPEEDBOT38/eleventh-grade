@@ -31,7 +31,7 @@ const PAIRS := {
 	"duster+tech": [
 		["SPIRIT IN THE MACHINE", [["tech", "I need to study the talking duster. For science."], ["duster_spirit", "I'm not a USB drive."], ["tech", "It speaks! Can I ask a question?"], ["duster", "...No."]]],
 		["DEBUG", [["tech", "I ran the duster through every scan. No chip. No transmitter. No battery."], ["duster_spirit", "I run on spite."], ["tech", "That's renewable."], ["duster", "(nods)"]]],
-		["1947", [["tech", "I found the old CCTV logs. A man with a duster. A circle of chalk. Nineteen forty-seven."], ["duster_spirit", "That's him."], ["tech", "I'll restore the footage. For you."], ["duster", "...Thank you."]]],
+		["1947", [["tech", "I found old CCTV logs. A man with a duster, drawing a circle of chalk."], ["duster_spirit", "...I'll tell you that one myself."], ["tech", "Then I'll restore the footage. For when you're ready."], ["duster", "...Thank you."]]],
 	],
 	"duster+tycoon": [
 		["CHALK-FREE LUNCH", [["tycoon", "Dev. Eat. You're a skeleton."], ["duster", "..."], ["duster_spirit", "He says he doesn't eat chalk."], ["tycoon", "Good. That's a start."]]],
@@ -41,7 +41,7 @@ const PAIRS := {
 	"hero+pen": [
 		["RULER AND PEN", [["pen", "You carry a steel ruler. Do you also keep pens?"], ["hero", "One. It's out of ink."], ["pen", "That's not a pen. That's a memory."], ["hero", "That's what I told the teacher."]]],
 		["MEASURE TWICE, WRITE ONCE", [["pen", "A true writer measures twice and writes once."], ["hero", "A true student never writes at all."], ["pen", "Then we are opposites. Let us become allies."], ["hero", "Fine. But I'm not touching your wall."]]],
-		["THE BACKBENCH PROTOCOL", [["pen", "I will give you the best pen I own."], ["hero", "The Reynolds?"], ["pen", "The Reynolds."], ["hero", "No. I'll keep the broken one. It reminds me who I am."]]],
+		["THE BACKBENCH PROTOCOL", [["pen", "I will give you the best pen I own."], ["hero", "The Reynolds?"], ["pen", "That one is not mine to give."], ["hero", "No. I'll keep the broken one. It reminds me who I am."]]],
 	],
 	"hero+rage": [
 		["THE QUIET AND THE LOUD", [["rage", "WHY DON'T YOU EVER SHOUT?"], ["hero", "I don't have enough to say."], ["rage", "THAT'S A TERRIBLE REASON."], ["hero", "It's the only one I have."]]],
@@ -61,7 +61,7 @@ const PAIRS := {
 	"hero+tycoon": [
 		["FREE SAMOSA", [["tycoon", "Eat. You look like a man with no marks."], ["hero", "I have no marks."], ["tycoon", "Good. A man with no marks can eat without guilt."], ["hero", "That's the best thing anyone has said all week."]]],
 		["THE TIFFIN DEAL", [["tycoon", "I'll feed you, you feed the enemy to the floor. Deal?"], ["hero", "Deal."], ["tycoon", "That's how my father ran the canteen. Feed. Punch. Repeat."], ["hero", "It's a good system."]]],
-		["EMPTY SEAT", [["tycoon", "Adi, I saved you a seat. At lunch. Every day."], ["hero", "Every day?"], ["tycoon", "Since the first day. You never came."], ["hero", "I'm here now."]]],
+		["EMPTY SEAT", [["tycoon", "Adi, I saved you a seat. At lunch. Every day."], ["hero", "Every day?"], ["tycoon", "Since the day we met. You always said later."], ["hero", "I'm here now."]]],
 	],
 	"pen+rage": [
 		["PAPERWORK", [["pen", "Your anger is poorly filed. Allow me to organise it."], ["rage", "You CAN'T FILE ME."], ["pen", "I have filed worse."], ["rage", "...Okay. Slowly."]]],
@@ -84,7 +84,7 @@ const PAIRS := {
 		["THE SPECIAL OF THE DAY", [["tycoon", "I'll cook. You write the specials on the board."], ["pen", "A partnership of art and appetite."], ["tycoon", "Appetite is art."], ["pen", "I'll note that."]]],
 	],
 	"rage+sports": [
-		["MORNING DETENTION", [["rage", "Why are we both in detention at six AM?"], ["sports", "You exploded. I ran. We both left a mark."], ["rage", "I left a CRATER."], ["sports", "I left a speed bump."]]],
+		["MORNING DETENTION", [["rage", "Why are we both in detention at six AM?"], ["sports", "Because on Monday you exploded and I ran. We both left a mark."], ["rage", "I left a CRATER."], ["sports", "I left a speed bump."]]],
 		["MORNING DETENTION II", [["sports", "You're late."], ["rage", "I'm NEVER late. I'm timed differently."], ["sports", "Then run with me. Slow enough that you don't blow up."], ["rage", "That's the dumbest idea. Fine."]]],
 		["EXPLOSIVE COUNTER-ATTACK", [["sports", "If I bait them, you blast them."], ["rage", "I like it when you're bait."], ["sports", "I'm FAST bait."], ["rage", "You're the best bait I've ever used."]]],
 	],
@@ -99,7 +99,7 @@ const PAIRS := {
 		["SPICE LEVEL", [["rage", "What's the spiciest thing you serve?"], ["tycoon", "My mother's pickle."], ["rage", "I'LL TRY IT."], ["tycoon", "No. You'll explode."]]],
 	],
 	"sports+tech": [
-		["SPEED AND SENSORS", [["tech", "I've tracked your speed. Forty kilometres an hour."], ["sports", "That's slow. I'm tired today."], ["tech", "That's faster than my drone."], ["sports", "I'll slow down for the drone."]]],
+		["SPEED AND SENSORS", [["tech", "I've tracked your speed. Forty kilometres an hour."], ["sports", "That's slow. I'm tired today."], ["tech", "That's faster than my bicycle."], ["sports", "I'll slow down for the bicycle."]]],
 		["THE LAP SENSOR", [["tech", "I put a sensor on the track. It logs every lap."], ["sports", "I hate it."], ["tech", "You've done 412 laps this week."], ["sports", "...That's a lot of laps."]]],
 		["FIELD DAY", [["tech", "Ishaan, I built you a stopwatch."], ["sports", "I don't need one. I've got a heartbeat."], ["tech", "Then I built you a heartbeat."], ["sports", "...That's the nicest thing a machine has ever done."]]],
 	],
@@ -147,7 +147,7 @@ static func scene(id: String) -> Array:
 		for r in range(1, 4):
 			if scene_id(ab[0], ab[1], r) == id:
 				var ent: Array = PAIRS[k][r - 1]
-				var steps: Array = [{"bg": BGS[r - 1]}, {"music": "menu"}]
+				var steps: Array = [{"bg": BGS[r - 1]}, {"music": "warm"}]
 				for ln in ent[1]:
 					var who: String = ln[0]
 					steps.append([who, ln[1]] if ln.size() < 3 else [who, ln[1], ln[2]])

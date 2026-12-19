@@ -13,6 +13,7 @@ var _pen_i := 0
 
 
 func _init() -> void:
+	super()
 	id = "board_results"
 	display_name = "BOARD RESULTS"
 	color = Color("c8a050")
@@ -22,7 +23,7 @@ func _init() -> void:
 	bxs = {"idle": 340.0, "attack": 307.0, "shout": 390.0, "hurt": 369.0, "idle2": 421.0, "idle3": 322.0, "move1": 309.0, "move2": 341.0, "wind2": 345.0, "strike2": 349.0, "ko": 282.0}
 	walk_speed = 45.0
 	ai_range = 90.0
-	atk_gap = Vector2(1.6, 2.6)
+	atk_gap = Vector2(2.5, 4.0)
 
 
 func on_fight_start() -> void:
@@ -36,12 +37,12 @@ func on_phase(n: int) -> void:
 	if n == 2:
 		announce("TIME'S UP! PENCILS DOWN!", Color("ffd060"))
 		scythe = add_hz("clock_scythe")
-		atk_gap = Vector2(1.3, 2.2)
+		atk_gap = Vector2(2.0, 3.5)
 	else:
 		announce("GRACE MARKS: DENIED!", Color("ff3030"))
 		if scythe:
 			scythe.interval = 4.2
-		atk_gap = Vector2(1.0, 1.7)
+		atk_gap = Vector2(1.6, 2.7)
 
 
 func pick_attack():

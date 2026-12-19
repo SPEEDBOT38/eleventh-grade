@@ -19,6 +19,7 @@ var _volley_i := 0
 
 
 func _init() -> void:
+	super()
 	id = "attendance_classroom"
 	display_name = "THE REGISTER"
 	color = Color("a02838")

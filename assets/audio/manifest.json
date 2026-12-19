@@ -192,7 +192,9 @@
   ]
  },
  "music": {
+  "alone": "music/alone.ogg",
   "ashwatthama": "music/ashwatthama.ogg",
+  "banter": "music/banter.ogg",
   "battle": "music/battle.ogg",
   "battle2": "music/battle2.ogg",
   "boss": "music/boss.ogg",
@@ -202,9 +204,16 @@
   "fear": "music/fear.ogg",
   "lowhp": "music/lowhp.ogg",
   "menu": "music/menu.ogg",
+  "mystery": "music/mystery.ogg",
+  "myth": "music/myth.ogg",
+  "ptm": "music/ptm.ogg",
+  "resolve": "music/resolve.ogg",
   "sad": "music/sad.ogg",
   "school": "music/school.ogg",
-  "victory": "music/victory.ogg"
+  "school_tense": "music/school_tense.ogg",
+  "tension": "music/tension.ogg",
+  "victory": "music/victory.ogg",
+  "warm": "music/warm.ogg"
  },
  "voice": {
   "ann_absent": "voice_tts/ann_absent.wav",

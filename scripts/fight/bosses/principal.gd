@@ -12,6 +12,7 @@ var bolt_n := 0
 
 
 func _init() -> void:
+	super()
 	id = "principal"
 	display_name = "THE PRINCIPAL"
 	color = Color("e0702a")

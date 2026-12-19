@@ -179,7 +179,12 @@ func _ready() -> void:
 	follow_gap = float(params.get("follow_gap", 66.0))
 	count_disp = float(Game.state.get("count_seen", Game.story_count()))
 	dusk = bool(params.get("dusk", false))
-	Game.event.emit("music", {"id": "sad" if (bool(params.get("fear", false)) or solo) else "menu"})  # roam screens had no music (victory/boss track bled in)
+	var walk_music := "school_tense" if int(Game.state.get("act", 1)) in [2, 3] else "school"
+	if solo:
+		walk_music = "alone"
+	if bool(params.get("fear", false)):
+		walk_music = "fear"
+	Game.event.emit("music", {"id": str(params.get("music", walk_music))})  # a roam step may carry its own "music"
 	if solo or Game.story_count() < 100:  # the emptier the school, the quieter it gets
 		Music.duck(true)
 	human = Game.cli.has("human")  # test player with a real player's inputs only: no teleporting, no skipping gates
@@ -1599,7 +1604,7 @@ func _chase_tick(d: float) -> void:
 		hb_t = clampf(gap / 220.0, 0.35, 1.2)
 		Sfx.play("land", -10.0, 0.35)
 	if not chase_done:
-		var want := "boss" if gap < 110.0 else "sad"
+		var want := "boss" if gap < 110.0 else "fear"
 		if Music.current != want:
 			Game.event.emit("music", {"id": want})
 

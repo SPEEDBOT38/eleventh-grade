@@ -50,6 +50,7 @@ const LEAP_H := 620.0
 
 
 func _init() -> void:
+	super()
 	id = "ashwatthama"
 	display_name = "ASHWATTHAMA"
 	color = Color("e8c050")
@@ -58,7 +59,7 @@ func _init() -> void:
 	body = Vector2(54, 96)
 	walk_speed = 88.0
 	ai_range = 118.0
-	atk_gap = Vector2(1.4, 2.3)
+	atk_gap = Vector2(1.9, 3.0)
 	warn_col = Color("30e0c0")
 
 
@@ -95,7 +96,7 @@ func on_phase(n: int) -> void:
 		arena.super_flash(self, "PHASE 2: POWER VACUUM")
 		arena.callout("ONE FROM EACH OF YOU. AS IT WAS TAKEN FROM ME.", GOLD, 3.0)
 		_revoke()
-		atk_gap = Vector2(1.2, 2.0)
+		atk_gap = Vector2(1.7, 2.7)
 	else:
 		arena.super_flash(self, "PHASE 3: THE SCHOOL IS HIS BODY")
 		for r in revoked:
@@ -116,7 +117,7 @@ func on_phase(n: int) -> void:
 		if "tech" in party or "tech" in roster:
 			add_hz("cctv_spotter")
 			arena.callout("NEEL: I'M IN THE CCTV ROOM. WATCH MY ARROWS.", Color("40e0ff"), 2.0)
-		atk_gap = Vector2(1.0, 1.7)
+		atk_gap = Vector2(1.5, 2.4)
 	get_tree().create_timer(1.5).timeout.connect(func(): force_frame = "" if not done else force_frame)
 
 

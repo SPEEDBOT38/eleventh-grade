@@ -7,27 +7,27 @@ const FIGHTS = {
 		"intro": "SENIOR BATCH: \"BOARDS ARE COMING, JUNIOR.\"", "win_text": "JUNIORS PASS!", "lose_text": "SENIORS WIN!",
 	},
 	"boss_attendance_1": {
-		"stage": "classroom", "team1": [{"kit": "attendance_classroom", "dmg_bonus": 0.65, "max_hp": 4800}], "max_active1": 1, "ai_level": 0.5, "time": 240, "music": "boss",
-		"intro": "ATTENDANCE I: THE REGISTER", "win_text": "PRESENT, SIR!", "lose_text": "ABSENT!",
+		"stage": "classroom", "team1": [{"kit": "attendance_classroom", "dmg_bonus": 0.2, "max_hp": 3450}], "max_active1": 1, "ai_level": 0.5, "time": 240, "music": "boss",
+		"intro": "FIRST ROLL CALL: THE REGISTER", "win_text": "PRESENT, SIR!", "lose_text": "ABSENT!",
 	},
 	"boss_attendance_2": {
-		"stage": "corridor", "team1": [{"kit": "attendance_corridor", "dmg_bonus": 1.5, "max_hp": 9000}], "max_active1": 1, "ai_level": 0.65, "time": 240, "music": "boss",
-		"intro": "ATTENDANCE II: THE ALL-SEEING EYE", "win_text": "CAMERA OFF!", "lose_text": "CAUGHT ON CCTV!",
+		"stage": "corridor", "team1": [{"kit": "attendance_corridor", "dmg_bonus": 0.8, "max_hp": 5300}], "max_active1": 1, "ai_level": 0.65, "time": 240, "music": "boss",
+		"intro": "SECOND ROLL CALL: THE ALL-SEEING EYE", "win_text": "A WALL SLIDES OPEN!", "lose_text": "CAUGHT ON CCTV!",
 	},
 	"boss_attendance_3": {
-		"stage": "assembly", "team1": [{"kit": "attendance_assembly", "dmg_bonus": 0.5, "max_hp": 8200}], "max_active1": 1, "ai_level": 0.7, "time": 240, "music": "boss",
-		"intro": "ATTENDANCE III: ASSEMBLY GROUND", "win_text": "FALL OUT!", "lose_text": "ATTENTION!",
+		"stage": "assembly", "team1": [{"kit": "attendance_assembly", "dmg_bonus": 0.3, "max_hp": 3300}], "max_active1": 1, "ai_level": 0.7, "time": 240, "music": "boss",
+		"intro": "THIRD ROLL CALL: THE DRILL MASTER", "win_text": "FALL OUT!", "lose_text": "ATTENTION!",
 	},
 	"boss_principal": {
-		"stage": "exam_hall", "gaze": true, "team1": [{"kit": "principal", "max_hp": 11500}], "max_active1": 1, "ai_level": 0.75, "time": 220, "music": "boss",
+		"stage": "exam_hall", "gaze": true, "team1": [{"kit": "principal", "dmg_bonus": 0.55, "max_hp": 5000}], "max_active1": 1, "ai_level": 0.75, "time": 220, "music": "boss",
 		"intro": "THE PRINCIPAL... POSSESSED", "win_text": "THE FLAME IS FREE", "lose_text": "DETENTION!",
 	},
 	"boss_board_results": {
-		"stage": "exam_hall", "gaze": true, "team1": [{"kit": "board_results", "dmg_bonus": 0.75, "max_hp": 7200}], "max_active1": 1, "ai_level": 0.75, "time": 260, "music": "boss",
+		"stage": "exam_hall", "gaze": true, "team1": [{"kit": "board_results", "dmg_bonus": 0.3, "max_hp": 3800}], "max_active1": 1, "ai_level": 0.75, "time": 260, "music": "boss",
 		"intro": "BOARD RESULTS: THE EXAM HALL NIGHTMARE", "win_text": "RESULTS WITHHELD!", "lose_text": "FAILED!",
 	},
 	"boss_ashwatthama": {
-		"stage": "assembly_final", "gaze": true, "team1": [{"kit": "ashwatthama", "max_hp": 14500, "dmg_bonus": 0.6}], "max_active1": 1, "ai_level": 0.8, "time": 300, "music": "ashwatthama", "finish_text": "FULL MARKS!",
+		"stage": "assembly_final", "gaze": true, "team1": [{"kit": "ashwatthama", "max_hp": 5100, "dmg_bonus": 0.3}], "max_active1": 1, "ai_level": 0.8, "time": 300, "music": "ashwatthama", "finish_text": "FULL MARKS!",
 		"intro": "ASHWATTHAMA: THE FINAL EXAM", "win_text": "FULL MARKS!", "lose_text": "ABSENT.",
 	},
 	"test_ash_weak": {"stage": "assembly_final", "team0": [{"kit": "hero", "max_hp": 30000}, {"kit": "rage", "max_hp": 30000}], "team1": [{"kit": "ashwatthama", "max_hp": 900}], "max_active1": 1, "time": 200, "music": "ashwatthama", "finish_text": "FULL MARKS!"},

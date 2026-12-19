@@ -177,7 +177,6 @@ func _load(sid: String) -> void:
 	idx = -1
 	Post.tone("comedy")
 	tone_now = "comedy"
-	Game.event.emit("music", {"id": "menu"})
 	_next()
 
 

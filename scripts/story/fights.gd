@@ -25,12 +25,12 @@ const FIGHTS := {
 	},
 	"act3_staff": {
 		"stage": "staff_room", "team1": [{"kit": "teacher_maths", "mob_hp": 2.2, "mob_dmg": 3.6}, {"kit": "teacher_pt", "mob_hp": 2.2, "mob_dmg": 3.6}], "ai_level": 0.8, "time": 99, "gaze": true,
-		"intro": "STAFF ROOM: MATHS MA'AM & PT SIR", "win_text": "STAFF MEETING ADJOURNED!", "lose_text": "SEE ME AFTER CLASS!", "music": "boss",
+		"intro": "STAFF ROOM: MATHS MA'AM & PT SIR", "win_text": "THE KEY IS YOURS!", "lose_text": "SEE ME AFTER CLASS!", "music": "boss",
 	},
 	# ---- Act 4: PTM rematches, parents watching (hazard "ptm": shame, Mumma-calls, Tycoon's mom cheers)
 	"ptm_bunty": {
 		"stage": "assembly", "team1": ["rival_bunty", "rival_chintu"], "ai_level": 0.5, "time": 99, "hazards": ["ptm", "chalk_rain"],
-		"intro": "IF I WIN, HE'LL SEE ME.", "win_text": "RESPECT!", "lose_text": "THE PARENTS SIGH!", "music": "battle2",
+		"intro": "IF I WIN, HE'LL SEE ME.", "win_text": "RESPECT!", "lose_text": "THE PARENTS SIGH!", "music": "ptm",
 		"spectators": [
 			{"name": "BUNTY'S DAD", "color": Color("c02840"), "mood": "angry", "say": "BETA, TUNE KYA KIYA?"},
 			{"name": "MUMMA", "color": Color("d04070"), "mood": "angry", "say": "KABIR!"},
@@ -40,7 +40,7 @@ const FIGHTS := {
 	},
 	"ptm_topper": {
 		"stage": "assembly", "team1": [{"kit": "rival_topper", "rival_dmg": 1.5}, {"kit": "rival_monitor", "rival_dmg": 1.5}], "ai_level": 0.55, "time": 99, "hazards": ["ptm", "rising_desks"],
-		"intro": "PTM REMATCH: THE LIST", "win_text": "RESPECT!", "lose_text": "98 WAS THE PEAK!", "music": "battle2",
+		"intro": "PTM REMATCH: THE LIST", "win_text": "RESPECT!", "lose_text": "98 WAS THE PEAK!", "music": "ptm",
 		"spectators": [
 			{"name": "TOPPER'S DAD", "color": Color("707080"), "mood": "angry", "say": "98 IN 6TH CLASS."},
 			{"name": "TOPPER'S MOM", "color": Color("8a7090"), "mood": "angry", "say": "(laminated folder)"},
@@ -50,7 +50,7 @@ const FIGHTS := {
 	},
 	"ptm_twins": {
 		"stage": "assembly", "team1": ["rival_twin_a", "rival_twin_b"], "ai_level": 0.6, "time": 99, "hazards": ["ptm", "moving_walls"],
-		"intro": "TWO BOYS, ONE NAME CARD.", "win_text": "WHO IS OLDER?", "lose_text": "IT WAS A TIE!", "music": "battle2",
+		"intro": "TWO BOYS, ONE NAME CARD.", "win_text": "WHO IS OLDER?", "lose_text": "IT WAS A TIE!", "music": "ptm",
 		"spectators": [
 			{"name": "TWINS' DAD", "color": Color("5a7a9a"), "mood": "angry", "say": "I WAS IN THE ROOM!"},
 			{"name": "TWINS' MOM", "color": Color("9a5a7a"), "mood": "angry", "say": "TWO MINUTES!"},
@@ -60,7 +60,7 @@ const FIGHTS := {
 	},
 	"ptm_seniors": {
 		"stage": "assembly", "team1": [{"kit": "senior_lead", "max_hp": 1650.0, "dmg_bonus": 0.9, "display_name": "VIKRAM"}, {"kit": "senior_muscle", "max_hp": 1650.0, "dmg_bonus": 0.9, "display_name": "BALWINDER"}], "ai_level": 0.68, "time": 99, "hazards": ["ptm", "pt_whistle"],
-		"intro": "SIX YEARS. NOBODY CAME.", "win_text": "DISMISSED!", "lose_text": "REPEAT THE GRADE!", "music": "boss",
+		"intro": "SIX YEARS. NOBODY CAME.", "win_text": "DISMISSED!", "lose_text": "REPEAT THE GRADE!", "music": "ptm",
 		"spectators": [
 			{"name": "SENIOR'S DAD", "color": Color("5a3a3a"), "mood": "angry", "say": "SIX YEARS?!"},
 			{"name": "MUMMA", "color": Color("d04070"), "mood": "angry", "say": "BEHAVE."},

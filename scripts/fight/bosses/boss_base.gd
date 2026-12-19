@@ -13,14 +13,17 @@ var warn_col := Color("ff3030")
 var told_intro := false
 var done := false
 var force_frame := ""  ## kit sets a sprite frame name to override the rig pose (roar, kneel, idle_free...)
+var _dbg := {}
+var _dbg_n := 0
 var flinch_t := 0.0  ## > 0 after a hit while idle: shows hit_high
 const UPP_PX := 50.0 / 440.0  ## sprite px -> authored units at draw_scale 1 (authored = px * UPP_PX * draw_scale)
 const Ink = preload("res://scripts/art/ink.gd")
 
 
+## Godot does not chain _init: every boss script calls super() first, or none of this runs.
 func _init() -> void:
 	is_boss = true
-	unit = 1.0
+	unit_fixed = true  # every boss was sized at the unit it has now; no snap to 1.0
 	ai_range = 70.0
 
 
@@ -126,6 +129,8 @@ func _bs_arm() -> void:
 
 func start_move(mv: Dictionary) -> void:
 	super.start_move(mv)
+	if Game.cli.has("movedbg"):
+		print("BOSSMOVE t=%.1f %s hp=%.0f" % [arena.t, mv.get("name", "?"), hp])
 	if Game.cli.has("bossmove") and str(mv.get("name", "")) == str(Game.cli["bossmove"]):
 		_bs_arm()
 
@@ -171,6 +176,13 @@ func char_process(d: float) -> void:
 		phase_n += 1
 		on_phase(phase_n)
 	boss_process(d)
+	if Game.cli.has("movedbg"):  # dev: seconds spent per state, printed every 30 s of fight
+		var k := state + ("+move" if move != null else "") + ("+pend" if pend != null else "")
+		_dbg[k] = float(_dbg.get(k, 0.0)) + d
+		_dbg["_sum"] = float(_dbg.get("_sum", 0.0)) + d
+		if int(arena.t / 30.0) != _dbg_n:
+			_dbg_n = int(arena.t / 30.0)
+			print("BOSSTIME arena.t=%.1f " % arena.t, _dbg)
 	var ok: Array = ["idle", "walk", "crouch", "jump"] if float_y > 0.0 else ["idle", "walk", "crouch"]
 	if state in ok and move == null:
 		if pend != null:

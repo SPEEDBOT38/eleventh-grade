@@ -18,6 +18,7 @@ var cam_was := false
 
 
 func _init() -> void:
+	super()
 	custom_body = true  # monster_base._init is not chained here; without it the rig draws and ignores wf/sf frames
 	texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	id = "attendance_assembly"
@@ -31,7 +32,7 @@ func _init() -> void:
 		"punch_wind": 215.0, "punch": 215.0, "leap": 195.0}
 	walk_speed = 85.0
 	ai_range = 75.0
-	atk_gap = Vector2(1.5, 2.4)
+	atk_gap = Vector2(2.0, 3.0)
 
 
 func setup_arena(_a) -> void:
@@ -47,7 +48,7 @@ func on_fight_start() -> void:
 func on_phase(n: int) -> void:
 	hold("roar", 1.2)
 	announce("VISHRAAM... NAHI! SAAVDHAAN!" if n == 2 else "PT PERIOD IS NEVER CANCELLED!", Color("ffa030"))
-	atk_gap = Vector2(1.5, 2.4) if n == 2 else Vector2(1.2, 2.0)
+	atk_gap = Vector2(2.0, 3.0) if n == 2 else Vector2(1.7, 2.6)
 
 
 func mouth() -> Vector2:

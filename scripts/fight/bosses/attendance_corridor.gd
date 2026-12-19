@@ -16,6 +16,7 @@ var zoom := {}  ## {"p": Vector2 locked target}
 
 
 func _init() -> void:
+	super()
 	id = "attendance_corridor"
 	display_name = "THE EYE"
 	color = Color("5a6a8a")

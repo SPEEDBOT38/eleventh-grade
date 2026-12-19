@@ -199,6 +199,8 @@ func _ready() -> void:
 	teams[1].max_active = int(cfg.get("max_active1", 1))
 	var t0: Array = cfg.get("team0", Game.state.get("party", ["hero", "rage"]))
 	var t1: Array = cfg.get("team1", ["dummy", "dummy"])
+	if Game.cli.has("party"):  # dev: --party=sports,tech picks the player's pair
+		t0 = Array(str(Game.cli["party"]).split(","))
 	_build_team(0, t0)
 	_build_team(1, t1)
 	# food in the bag gets eaten before a story fight (not the tutorial): +10% max HP for the duo, one item per fight
@@ -497,6 +499,9 @@ func _process(d: float) -> void:
 				get(nm).visible = false
 		for c in get_children():
 			if c is Crowd and "crowd" in hl:
+				c.visible = false
+		for c in hud_layer.get_children():
+			if c is Tips and "tips" in hl:  # clean footage (tips reparent to the hud layer)
 				c.visible = false
 		if "fighters" in hl:
 			for c in world.get_children():
